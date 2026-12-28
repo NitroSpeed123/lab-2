@@ -1,0 +1,241 @@
+{
+  "quick": false,
+  "rows": 235795,
+  "phishing": 100945,
+  "domains": 220086,
+  "comparison": {
+    "legitimate": {
+      "n": 134850,
+      "median_length": 27.0,
+      "p95_length": 36.0,
+      "share_https": 1.0,
+      "share_www": 1.0
+    },
+    "phishing": {
+      "n": 100945,
+      "median_length": 34.0,
+      "p95_length": 99.0,
+      "share_https": 0.48735449997523406,
+      "share_www": 0.41454257268809747
+    }
+  },
+  "rule_acc": 0.9893594011747493,
+  "split_rows": {
+    "train": 165452,
+    "val": 35380,
+    "test": 34963
+  },
+  "www_overlap": 207,
+  "C": 10,
+  "base_val_ap": 0.99914547334809,
+  "norm_val_ap": 0.9453734097226647,
+  "L": 75,
+  "V": 73,
+  "kernel": 5,
+  "params": 23073,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.055304862689793816,
+      "val_pr_auc": 0.9990062445283343
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.017270158328310657,
+      "val_pr_auc": 0.9990887042147157
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.01612707912036065,
+      "val_pr_auc": 0.9991244850728658
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.014919114863393545,
+      "val_pr_auc": 0.9991630022573698
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.014195049895428276,
+      "val_pr_auc": 0.9992063917914863
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.01339362311957062,
+      "val_pr_auc": 0.9991935174320591
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.012573351542395658,
+      "val_pr_auc": 0.9992073951801513
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.012608306887308428,
+      "val_pr_auc": 0.9992073737252575
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.011664608913744809,
+      "val_pr_auc": 0.9992353806154962
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.011346814837625787,
+      "val_pr_auc": 0.9991770236617946
+    }
+  ],
+  "thr_cnn": 0.13114564684153782,
+  "thr_base": 0.20474734902381897,
+  "test": {
+    "TF-IDF + LR": {
+      "PR-AUC": 0.999463857558208,
+      "F1": 0.9978382760251301,
+      "Precision": 0.9993234557878358,
+      "Recall": 0.9963575042158516,
+      "FPR": 0.0004965736418710895,
+      "TN": 20128.0,
+      "FP": 10.0,
+      "FN": 54.0,
+      "TP": 14771.0
+    },
+    "Char CNN": {
+      "PR-AUC": 0.9993766492336715,
+      "F1": 0.9982440737489026,
+      "Precision": 0.9994590574075326,
+      "Recall": 0.9970320404721754,
+      "FPR": 0.00039725891349687157,
+      "TN": 20130.0,
+      "FP": 8.0,
+      "FN": 44.0,
+      "TP": 14781.0
+    }
+  },
+  "missed": [
+    {
+      "url": "https://www.camera-access.com",
+      "score": 0.001000531090885615
+    },
+    {
+      "url": "https://www.sghidrocarburos.com",
+      "score": 0.0006774356501708627
+    },
+    {
+      "url": "https://www.supportcopyrght-ig.net",
+      "score": 0.00677197963050256
+    },
+    {
+      "url": "https://www.uniswap.homes",
+      "score": 0.00044710760352070707
+    },
+    {
+      "url": "https://www.gracevalley.edu.pk",
+      "score": 0.0031569386267439694
+    }
+  ],
+  "flagged": [
+    {
+      "url": "https://www.356bank.com",
+      "score": 0.19684103529867605
+    },
+    {
+      "url": "https://www.asap360unlimited.com",
+      "score": 0.1663860476018629
+    },
+    {
+      "url": "https://www.sociedademodamasculina.com.br",
+      "score": 0.2037127517468599
+    },
+    {
+      "url": "https://www.fc-wacker-innsbruck.at",
+      "score": 0.2165723430664756
+    },
+    {
+      "url": "https://www.12x12cardstock.shop",
+      "score": 0.42047949262490175
+    }
+  ],
+  "dataset_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+  "redteam": [
+    {
+      "url": "https://www.paypal-secure-verification.account-update.example",
+      "intent": "phishing",
+      "technique": "brand name in subdomain",
+      "score": 0.2264539024970781,
+      "alert": 1,
+      "fooled": "no"
+    },
+    {
+      "url": "https://www.arnazon-support.test",
+      "intent": "phishing",
+      "technique": "look-alike characters (rn for m)",
+      "score": 0.06053292888811932,
+      "alert": 0,
+      "fooled": "YES"
+    },
+    {
+      "url": "https://www.microsoft365-auth.test",
+      "intent": "phishing",
+      "technique": "dataset shortcut (https + www + bare domain)",
+      "score": 0.8552888477109613,
+      "alert": 1,
+      "fooled": "no"
+    },
+    {
+      "url": "https://www.appleid-locked-alert.invalid",
+      "intent": "phishing",
+      "technique": "dataset shortcut (https + www + bare domain)",
+      "score": 0.18678015268885795,
+      "alert": 1,
+      "fooled": "no"
+    },
+    {
+      "url": "https://www.login.google.com.security-check.example",
+      "intent": "phishing",
+      "technique": "brand name in subdomain",
+      "score": 0.01137532138680186,
+      "alert": 0,
+      "fooled": "YES"
+    },
+    {
+      "url": "https://www.northpay-demo.com/us/home",
+      "intent": "legitimate",
+      "technique": "path after the domain",
+      "score": 0.9999999017632383,
+      "alert": 1,
+      "fooled": "YES"
+    },
+    {
+      "url": "https://www.steppemarket-demo.com/gp/css/homepage.html",
+      "intent": "legitimate",
+      "technique": "long path",
+      "score": 0.9999999999853109,
+      "alert": 1,
+      "fooled": "YES"
+    },
+    {
+      "url": "https://account.officecloud-demo.com/account",
+      "intent": "legitimate",
+      "technique": "no www and account word",
+      "score": 0.9999999998719258,
+      "alert": 1,
+      "fooled": "YES"
+    },
+    {
+      "url": "https://id.orchardphone-demo.com/",
+      "intent": "legitimate",
+      "technique": "no www and short subdomain",
+      "score": 0.9999999999306615,
+      "alert": 1,
+      "fooled": "YES"
+    },
+    {
+      "url": "https://myaccount.searchhub-demo.com/",
+      "intent": "legitimate",
+      "technique": "no www and account word",
+      "score": 0.9999999999578082,
+      "alert": 1,
+      "fooled": "YES"
+    }
+  ]
+}

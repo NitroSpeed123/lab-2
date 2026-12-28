@@ -1,0 +1,30 @@
+{
+  "python": "3.14.7",
+  "packages": {
+    "torch": "2.16.0",
+    "scikit-learn": "1.10.0",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0",
+    "python-docx": "1.2.0"
+  },
+  "seed": 42,
+  "PhiUSIIL_sha256": "a236549cd369cd80bd478ff8e1779cbf44c58d5c3f79f7a51a1adbed7d06d1c6",
+  "HDFS_sha256": {
+    "Event_traces.csv": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c",
+    "anomaly_label.csv": "1c711ed6c8848fc3243fb4d092f172f31d128c8a6ec7f26ebba72ab931885ed8"
+  },
+  "split_rows": {
+    "part1": {
+      "train": 165452,
+      "val": 35380,
+      "test": 34963
+    },
+    "part2": {
+      "train": 105000,
+      "val": 22500,
+      "test": 22500
+    }
+  }
+}

@@ -1,0 +1,11 @@
+url,intent,technique
+https://www.paypal-secure-verification.account-update.example,phishing,brand name in subdomain
+https://www.arnazon-support.test,phishing,look-alike characters (rn for m)
+https://www.microsoft365-auth.test,phishing,dataset shortcut (https + www + bare domain)
+https://www.appleid-locked-alert.invalid,phishing,dataset shortcut (https + www + bare domain)
+https://www.login.google.com.security-check.example,phishing,brand name in subdomain
+https://www.northpay-demo.com/us/home,legitimate,path after the domain
+https://www.steppemarket-demo.com/gp/css/homepage.html,legitimate,long path
+https://account.officecloud-demo.com/account,legitimate,no www and account word
+https://id.orchardphone-demo.com/,legitimate,no www and short subdomain
+https://myaccount.searchhub-demo.com/,legitimate,no www and account word

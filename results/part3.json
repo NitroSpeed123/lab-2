@@ -1,0 +1,35 @@
+{
+  "forecast_table": {
+    "URLs, 42% phishing": {
+      "PR-AUC": 0.9993766492336715,
+      "alerts": 4229.900180190487,
+      "false alarms": 2.288133169350456
+    },
+    "URLs, 10% phishing": {
+      "PR-AUC": 0.9985101444730469,
+      "alerts": 1000.6073706936473,
+      "false alarms": 3.575330221471844
+    },
+    "URLs, 1% phishing": {
+      "PR-AUC": 0.9976817412274376,
+      "alerts": 103.63606729083658,
+      "false alarms": 3.9328632436190287
+    },
+    "Blocks, same mix as test": {
+      "PR-AUC": 0.9782247458198331,
+      "alerts": 300.8020186172391,
+      "false alarms": 14.222352456389359
+    },
+    "Blocks, unseen sequences only": {
+      "PR-AUC": 0.9197785781814417,
+      "alerts": 2121.212121212121,
+      "false alarms": 291.37529137529134
+    }
+  },
+  "ours": {
+    "url_pr_auc": 0.999,
+    "url_alerts_per_10000": 4230,
+    "log_pr_auc": 0.978,
+    "log_alerts_per_10000": 301
+  }
+}

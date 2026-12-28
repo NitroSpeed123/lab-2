@@ -1,0 +1,145 @@
+{
+  "quick": false,
+  "stats": {
+    "n": 150000,
+    "anomalies": 4392,
+    "median": 19.0,
+    "p95": 28.0,
+    "max": 298,
+    "event_ids": 29,
+    "distinct_sequences": 7988
+  },
+  "split_rows": {
+    "train": 105000,
+    "val": 22500,
+    "test": 22500
+  },
+  "seen": {
+    "seen in train": {
+      "blocks": 21642,
+      "anomalies": 492,
+      "anomaly share": 0.02273357360687552
+    },
+    "unseen": {
+      "blocks": 858,
+      "anomalies": 167,
+      "anomaly share": 0.19463869463869463
+    }
+  },
+  "base_val_ap": 0.9407890062101347,
+  "L": 32,
+  "truncated": {
+    "normal": 0.00782924015164002,
+    "anomaly": 0.07399817850637523
+  },
+  "cell": "LSTM",
+  "params": 21553,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3244782210802748,
+      "val_pr_auc": 0.9258781057230372
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.0707964005299977,
+      "val_pr_auc": 0.9685829575631696
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.045857170609633124,
+      "val_pr_auc": 0.9584639951832143
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03068691560257049,
+      "val_pr_auc": 0.9578287116653295
+    }
+  ],
+  "thr_rnn": 0.9753157569433124,
+  "thr_base": 0.7150279195765521,
+  "test": {
+    "Counts + LR | all": {
+      "PR-AUC": 0.9508499870952399,
+      "F1": 0.9791356184798807,
+      "Precision": 0.9619326500732065,
+      "Recall": 0.9969650986342944,
+      "FPR": 0.0011904216839888284,
+      "TN": 21815,
+      "FP": 26,
+      "FN": 2,
+      "TP": 657
+    },
+    "Counts + LR | unseen": {
+      "PR-AUC": 0.8901174917938065,
+      "F1": 0.9401709401709402,
+      "Precision": 0.8967391304347826,
+      "Recall": 0.9880239520958084,
+      "FPR": 0.027496382054992764,
+      "TN": 672,
+      "FP": 19,
+      "FN": 2,
+      "TP": 165
+    },
+    "LSTM | all": {
+      "PR-AUC": 0.9782247458198331,
+      "F1": 0.9655688622754491,
+      "Precision": 0.9527326440177253,
+      "Recall": 0.9787556904400607,
+      "FPR": 0.0014651343802939425,
+      "TN": 21809,
+      "FP": 32,
+      "FN": 14,
+      "TP": 645
+    },
+    "LSTM | unseen": {
+      "PR-AUC": 0.9197785781814417,
+      "F1": 0.8997134670487106,
+      "Precision": 0.8626373626373627,
+      "Recall": 0.9401197604790419,
+      "FPR": 0.0361794500723589,
+      "TN": 666,
+      "FP": 25,
+      "FN": 10,
+      "TP": 157
+    }
+  },
+  "shuffled": {
+    "PR-AUC": 0.05603507337809937,
+    "F1": 0.08250424654210144,
+    "Precision": 0.043574846206425155,
+    "Recall": 0.7738998482549317,
+    "FPR": 0.5125223204065747,
+    "TN": 10647,
+    "FP": 11194,
+    "FN": 149,
+    "TP": 510
+  },
+  "explained": [
+    {
+      "block": "blk_6217513308461756956",
+      "title": "Detected anomaly 1",
+      "score": 0.9966884683490963,
+      "n_events": 20,
+      "events": "E5 E5 E22 E5 E11 E9 E11 E9 E11 E9 E26 E26 E26 E23 E23 E23 E21 E20 E21 E21"
+    },
+    {
+      "block": "blk_8746498067690094543",
+      "title": "Detected anomaly 2",
+      "score": 0.9913485537098462,
+      "n_events": 20,
+      "events": "E5 E22 E5 E5 E11 E9 E11 E9 E11 E9 E26 E26 E26 E27 E23 E23 E23 E21 E21 E21"
+    },
+    {
+      "block": "blk_-8692505341300910301",
+      "title": "Missed anomaly",
+      "score": 0.005182519519074663,
+      "n_events": 26,
+      "events": "E22 E5 E5 E5 E26 E27 E26 E11 E9 E11 E9 E11 E9 E26 E4 E3 E4 E2 E2 E2 E23 E23 E23 E21 E21 E21"
+    }
+  ],
+  "sha256": {
+    "Event_traces.csv": "68cd80eac007b28f5ca10d8acceb104d61067e74e1c4eef2c6c6015b2d769d3c",
+    "anomaly_label.csv": "1c711ed6c8848fc3243fb4d092f172f31d128c8a6ec7f26ebba72ab931885ed8"
+  }
+}
